@@ -34,7 +34,7 @@ export function Header() {
         </nav>
 
         <ButtonLink href="#reservation" className="hidden sm:inline-flex">
-          予約する
+          LINE予約
         </ButtonLink>
       </div>
     </header>

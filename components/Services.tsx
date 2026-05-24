@@ -16,10 +16,10 @@ export function Services() {
           <SectionHeading
             eyebrow="Services / Price"
             title="髪の今とこれからに合わせたメニュー。"
-            lead="初めての方にもわかりやすい価格設定で、必要なケアを丁寧にご提案します。"
+            lead="初めての方にもわかりやすい価格設定で、髪質やライフスタイルに合わせた必要なケアを丁寧にご提案します。"
           />
           <div className="lg:justify-self-end">
-            <ButtonLink href="#reservation">メニュー相談を予約する</ButtonLink>
+            <ButtonLink href="#reservation">初回特典つきで相談する</ButtonLink>
           </div>
         </div>
 
